@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Lab_3.Dark" parent="Theme.Material3.Dark.NoActionBar">
+        <!-- Главный цвет (фон бейджа дня) -->
+        <item name="colorPrimary">#FF8A50</item>
+        <item name="colorPrimaryVariant">#FF6B35</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        
+        <!-- Вторичный цвет -->
+        <item name="colorSecondary">#FFCA7B</item>
+        <item name="colorOnSecondary">@android:color/black</item>
+        
+        <!-- Фон приложения -->
+        <item name="android:colorBackground">#FF121212</item>
+        
+        <!-- Фон карточки -->
+        <item name="colorSurface">#FF1E1E1E</item>
+        <item name="colorOnSurface">#FFE6E1E5</item>
+        <item name="colorOnSurfaceVariant">#FFCAC4D0</item>
+    </style>
+</resources>
