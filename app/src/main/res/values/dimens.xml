@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Отступы карточки -->
+    <dimen name="card_margin">8dp</dimen>
+    <dimen name="card_padding">12dp</dimen>
+    <dimen name="card_corner_radius">12dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+
+    <!-- Размеры изображения рецепта -->
+    <dimen name="recipe_image_width">80dp</dimen>
+    <dimen name="recipe_image_height">80dp</dimen>
+
+    <!-- Размеры бейджа дня -->
+    <dimen name="day_badge_width">50dp</dimen>
+    <dimen name="day_badge_height">24dp</dimen>
+    <dimen name="day_badge_text_size">10sp</dimen>
+
+    <!-- Отступы внутри элемента списка -->
+    <dimen name="item_margin_start">12dp</dimen>
+    <dimen name="item_margin_end">8dp</dimen>
+
+    <!-- Размеры текста заголовка -->
+    <dimen name="text_size_title">16sp</dimen>
+    <dimen name="text_size_description">14sp</dimen>
+
+    <!-- Размеры текста в диалоге -->
+    <dimen name="text_size_dialog_day">14sp</dimen>
+    <dimen name="text_size_dialog_title">22sp</dimen>
+    <dimen name="text_size_dialog_description">16sp</dimen>
+    <dimen name="dialog_image_height">300dp</dimen>
+    <dimen name="dialog_padding">16dp</dimen>
+
+    <!-- Отступы RecyclerView -->
+    <dimen name="recycler_padding">4dp</dimen>
+</resources>
